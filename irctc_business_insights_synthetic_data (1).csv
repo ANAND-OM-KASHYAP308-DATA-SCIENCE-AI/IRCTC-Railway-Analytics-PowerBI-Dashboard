@@ -1,0 +1,65 @@
+Booking_ID,PNR1000015197,,,,
+User_ID,USR_386672,,,,
+Booking_Date,1/9/2025,,,,
+Booking_Time,0.005972222,,,,
+Travel_Date,5/20/2025,,,,
+Train_Number,12662,,,,
+Train_Name,Bengaluru Garib Rath Express,,,,
+Train_Type,Garib Rath Express,,,,
+Railway_Zone,South Western / Southern Railway,,,,
+Source_Station,SBC (Bengaluru),,,,
+Destination_Station,MAS (Chennai Central),,,,
+Route,Bengaluru - Chennai,,,,
+Distance_KM,362,,,,
+Travel_Class,3A,,,,
+Booking_Type,Tatkal,,,,
+Booking_Channel,IRCTC Website,,,,
+Partner_Platform,Direct IRCTC,,,,
+Passenger_Count,2,,,,
+Base_Fare_INR,676,,,,
+Surge_Tatkal_Charges_INR,154,,,,
+Catering_Charges_INR,0,,,,
+Taxes_And_Convenience_INR,38,,,,
+Total_Revenue_INR,868,,,,
+Payment_Method,Net Banking,,,,
+Booking_Status,Confirmed,,,,
+Train_Capacity,1150,,,,
+Occupancy_Percentage,67.5,,,,
+On_Time_Delay_Mins,0,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,Booking_ID,PNR1000000167
+,,,,User_ID,USR_400009
+,,,,Booking_Date,45658
+,,,,Booking_Time,0.558298611
+,,,,Travel_Date,45809
+,,,,Train_Number,12016
+,,,,Train_Name,Delhi Shatabdi Express
+,,,,Train_Type,Shatabdi Express
+,,,,Railway_Zone,Northern / Eastern Railway
+,,,,Source_Station,NDLS (New Delhi)
+,,,,Destination_Station,HWH (Howrah/Kolkata)
+,,,,Route,Delhi - Howrah
+,,,,Distance_KM,1447
+,,,,Travel_Class,EC
+,,,,Booking_Type,Reserved
+,,,,Booking_Channel,IRCTC Website
+,,,,Partner_Platform,Direct IRCTC
+,,,,Passenger_Count,1
+,,,,Base_Fare_INR,2398
+,,,,Surge_Tatkal_Charges_INR,0
+,,,,Catering_Charges_INR,290
+,,,,Taxes_And_Convenience_INR,137
+,,,,Total_Revenue_INR,2825
+,,,,Payment_Method,Credit Card
+,,,,Booking_Status,Confirmed
+,,,,Train_Capacity,780
+,,,,Occupancy_Percentage,88.7
+,,,,On_Time_Delay_Mins,45
